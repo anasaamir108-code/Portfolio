@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammed Anas — Graphic Designer &amp; Frontend Developer</title>
+<meta name="description" content="Portfolio of Muhammed Anas, Graphic Designer and Frontend Developer based in Karachi, Pakistan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Corner registration marks (fixed, viewport) -->
+<div class="reg-mark reg-tl" aria-hidden="true"></div>
+<div class="reg-mark reg-tr" aria-hidden="true"></div>
+<div class="reg-mark reg-bl" aria-hidden="true"></div>
+<div class="reg-mark reg-br" aria-hidden="true"></div>
+
+<!-- Progress rail -->
+<div class="scroll-rail" aria-hidden="true"><div class="scroll-rail-fill" id="scrollFill"></div></div>
+
+<!-- Side nav -->
+<nav class="side-nav" id="sideNav">
+  <a href="#hero" class="nav-link" data-label="INDEX">index</a>
+  <a href="#profile" class="nav-link" data-label="PROFILE">profile</a>
+  <a href="#work" class="nav-link" data-label="WORK">work</a>
+  <a href="#skills" class="nav-link" data-label="SKILLS">skills</a>
+  <a href="#education" class="nav-link" data-label="EDU">education</a>
+  <a href="#contact" class="nav-link" data-label="CONTACT">contact</a>
+</nav>
+
+<!-- Mobile top bar -->
+<header class="mobile-bar">
+  <span class="mono-tag">M.ANAS — PORTFOLIO</span>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="section hero" id="hero">
+    <div class="crop-frame">
+      <div class="crop tl"></div><div class="crop tr"></div>
+      <div class="crop bl"></div><div class="crop br"></div>
+
+      <h1 class="hero-name">
+        <span class="line">MUHAMMED</span>
+        <span class="line accent-outline">ANAS</span>
+      </h1>
+
+      <div class="hero-code" aria-hidden="true">
+        <span class="code-line"><span class="tok-kw">const</span> <span class="tok-var">Muhammed Anas</span> = {</span>
+        <span class="code-line indent"><span class="tok-key">role</span>: <span class="tok-str">"Graphic Designer"</span>,</span>
+        <span class="code-line indent"><span class="tok-key">alsoRole</span>: <span class="tok-str">"Frontend Developer"</span>,</span>
+        <span class="code-line indent"><span class="tok-key">base</span>: <span class="tok-str">"Karachi, PK"</span>,</span>
+        <span class="code-line indent"><span class="tok-key">status</span>: <span class="tok-str">"open to work"</span><span class="cursor">▌</span></span>
+        <span class="code-line">};</span>
+      </div>
+
+      <p class="hero-sub">Building the pixel-perfect and the well-typeset —<br>one half Figma canvas, one half codebase.</p>
+
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">View the work<span class="btn-arrow">→</span></a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </div>
+
+    <div class="hero-photo-wrap">
+      <div class="hero-photo-frame">
+        <div class="crop tl"></div><div class="crop tr"></div>
+        <div class="crop bl"></div><div class="crop br"></div>
+        <img src="assets/anas.jpg" alt="Portrait of Muhammed Anas" class="hero-photo">
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFILE -->
+  <section class="section" id="profile">
+    <div class="section-head">
+      <span class="mono-tag section-num">§ 01</span>
+      <h2 class="section-title">Profile</h2>
+    </div>
+    <div class="profile-grid">
+      <p class="profile-copy">
+        I split my time between two disciplines that most people keep apart: designing things that look right,
+        and building the interfaces that make them work. It started with branding and layout — typography,
+        colour, print collateral, the whole visual-storytelling toolkit — and grew into shipping that same
+        eye for detail as real, working front-end code.
+      </p>
+      <p class="profile-copy">
+        Right now that means leading a design team at Dial&nbsp;Artis by day, and studying Computer Science
+        at Iqra University by night — treating every brief as both a design problem and an engineering one.
+      </p>
+      <ul class="profile-facts">
+        <li><span class="fact-label">Based in</span><span class="fact-value">Karachi, Pakistan</span></li>
+        <li><span class="fact-label">Currently</span><span class="fact-value">Team Leader, Dial Artis</span></li>
+        <li><span class="fact-label">Studying</span><span class="fact-value">B.S. Computer Science, Iqra University</span></li>
+        <li><span class="fact-label">Languages</span><span class="fact-value">English, Urdu — native</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="section" id="work">
+    <div class="section-head">
+      <span class="mono-tag section-num">§ 02</span>
+      <h2 class="section-title">Work Experience</h2>
+    </div>
+
+    <ol class="timeline">
+      <li class="timeline-item">
+        <div class="timeline-marker"><span class="timeline-index">02</span></div>
+        <div class="timeline-card">
+          <div class="crop tl"></div><div class="crop tr"></div><div class="crop bl"></div><div class="crop br"></div>
+          <div class="card-top">
+            <h3 class="card-title">Team Leader &amp; Graphic Designer</h3>
+            <span class="mono-tag card-date">2023 — PRESENT</span>
+          </div>
+          <p class="card-org">Dial Artis</p>
+          <p class="card-body">
+            Leading a team of designers producing visual content across digital, print and social platforms.
+            Responsible for project coordination, on-brand quality control and developing brand identities and
+            marketing collateral that hold up at scale.
+          </p>
+          <div class="tag-row">
+            <span class="chip chip-design">Team Leadership</span>
+            <span class="chip chip-design">Brand Identity</span>
+            <span class="chip chip-design">Art Direction</span>
+          </div>
+        </div>
+      </li>
+
+      <li class="timeline-item">
+        <div class="timeline-marker"><span class="timeline-index">01</span></div>
+        <div class="timeline-card">
+          <div class="crop tl"></div><div class="crop tr"></div><div class="crop bl"></div><div class="crop br"></div>
+          <div class="card-top">
+            <h3 class="card-title">Senior Graphic Designer</h3>
+            <span class="mono-tag card-date">2021 — 2023</span>
+          </div>
+          <p class="card-org">Media Hive</p>
+          <p class="card-body">
+            Created visually compelling designs across digital, print and social media. Specialised in branding,
+            layout design, typography, illustration and marketing collateral — with a keen eye for detail and a
+            strong sense of visual storytelling.
+          </p>
+          <div class="tag-row">
+            <span class="chip chip-design">Branding</span>
+            <span class="chip chip-design">Layout Design</span>
+            <span class="chip chip-design">Typography</span>
+          </div>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="section-head">
+      <span class="mono-tag section-num">§ 03</span>
+      <h2 class="section-title">Skills</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skills-col">
+        <p class="mono-tag skills-label">/* design */</p>
+        <div class="tag-row wrap">
+          <span class="chip chip-design">Branding</span>
+          <span class="chip chip-design">Layout Design</span>
+          <span class="chip chip-design">Typography</span>
+          <span class="chip chip-design">Illustration</span>
+          <span class="chip chip-design">Marketing Collateral</span>
+          <span class="chip chip-design">Visual Storytelling</span>
+          <span class="chip chip-design">Art Direction</span>
+        </div>
+      </div>
+      <div class="skills-col">
+        <p class="mono-tag skills-label">// development</p>
+        <div class="tag-row wrap">
+          <span class="chip chip-dev">HTML5</span>
+          <span class="chip chip-dev">CSS3</span>
+          <span class="chip chip-dev">JavaScript</span>
+          <span class="chip chip-dev">Responsive Design</span>
+          <span class="chip chip-dev">UI Development</span>
+          <span class="chip chip-dev">Problem Solving</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="section-head">
+      <span class="mono-tag section-num">§ 04</span>
+      <h2 class="section-title">Education</h2>
+    </div>
+
+   <ol class="timeline">
+      <li class="timeline-item">
+        <div class="timeline-marker"><span class="timeline-index">04</span></div>
+        <div class="timeline-card">
+          <div class="crop tl"></div><div class="crop tr"></div><div class="crop bl"></div><div class="crop br"></div>
+          <div class="card-top">
+            <h3 class="card-title">Diploma — GenAI, Web3 &amp; Metaverse</h3>
+            <span class="mono-tag card-date">2023 — PRESENT</span>
+          </div>
+          <p class="card-org">GIAIC — Governor Sindh Initiative for GenAI, Web3 and Metaverse</p>
+          <p class="card-body">Building hands-on skills across generative AI, Web3 and metaverse technologies alongside a formal computer science education.</p>
+        </div>
+      </li>
+      <li class="timeline-item">
+        <div class="timeline-marker"><span class="timeline-index">03</span></div>
+        <div class="timeline-card">
+          <div class="crop tl"></div><div class="crop tr"></div><div class="crop bl"></div><div class="crop br"></div>
+          <div class="card-top">
+            <h3 class="card-title">B.S. Computer Science</h3>
+            <span class="mono-tag card-date">2024 — IN PROGRESS</span>
+          </div>
+          <p class="card-org">Iqra University</p>
+          <p class="card-body">Building a formal foundation in programming, algorithms, data structures and software development.</p>
+        </div>
+      </li>
+      <li class="timeline-item">
+        <div class="timeline-marker"><span class="timeline-index">02</span></div>
+        <div class="timeline-card">
+          <div class="crop tl"></div><div class="crop tr"></div><div class="crop bl"></div><div class="crop br"></div>
+          <div class="card-top">
+            <h3 class="card-title">Intermediate — Computer Science</h3>
+            <span class="mono-tag card-date">2022 — 2024</span>
+          </div>
+          <p class="card-org">Govt Islamia Science College</p>
+          <p class="card-body">In-depth grounding in Computer Science; strengthened analytical, problem-solving and critical thinking skills.</p>
+        </div>
+      </li>
+      <li class="timeline-item">
+        <div class="timeline-marker"><span class="timeline-index">01</span></div>
+        <div class="timeline-card">
+          <div class="crop tl"></div><div class="crop tr"></div><div class="crop bl"></div><div class="crop br"></div>
+          <div class="card-top">
+            <h3 class="card-title">Matriculation</h3>
+            <span class="mono-tag card-date">2009 — 2022</span>
+          </div>
+          <p class="card-org">The Vision School</p>
+          <p class="card-body">A foundation in core subjects, discipline and a lasting love for learning.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="crop-frame contact-frame">
+      <div class="crop tl"></div><div class="crop tr"></div><div class="crop bl"></div><div class="crop br"></div>
+      <p class="mono-tag section-num">§ 05 — LET'S TALK</p>
+      <h2 class="contact-title">Have a brief?<br>Or just a bug to fix.</h2>
+      <p class="contact-sub">Open to design, front-end, or the messy overlap of both.</p>
+
+      <div class="contact-list">
+        <a class="contact-row" href="mailto:anasamir650@gmail.com">
+          <span class="contact-key">EMAIL</span>
+          <span class="contact-val">anasamir650@gmail.com</span>
+          <span class="btn-arrow">→</span>
+        </a>
+        <a class="contact-row" href="tel:+923083853428">
+          <span class="contact-key">PHONE</span>
+          <span class="contact-val">+92 308 3853428</span>
+          <span class="btn-arrow">→</span>
+        </a>
+        <div class="contact-row contact-row-static">
+          <span class="contact-key">LOCATION</span>
+          <span class="contact-val">Bufferzone 15-B, Karachi, Pakistan</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span class="mono-tag">© 2026 MUHAMMED ANAS</span>
+    <span class="mono-tag">BUILT WITH HTML / CSS / JS</span>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
